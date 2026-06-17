@@ -1,0 +1,298 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+html,
+body,
+#root{
+    width:100%;
+    overflow-x:hidden;
+}
+
+/* Navbar */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:80px;
+    background:black;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 60px;
+    z-index:1000;
+}
+
+.logo{
+    color:white;
+    font-size:40px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    gap:35px;
+    list-style:none;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-size:22px;
+}
+
+.nav-links a:hover{
+    color:#0d6efd;
+}
+
+/* Home */
+
+.hero{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:120px 80px 40px;
+}
+
+.hero-content{
+    flex:1;
+}
+
+.hero-title{
+    font-size:75px;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.hero-title span{
+    color:#0d6efd;
+    margin-left:12px;
+}
+
+.hero-content h2{
+    font-size:45px;
+    margin-bottom:25px;
+}
+
+.hero-content p{
+    font-size:28px;
+    line-height:1.6;
+    max-width:700px;
+    margin-bottom:30px;
+}
+
+.buttons button{
+    padding:15px 35px;
+    border:none;
+    border-radius:5px;
+    background:#0d6efd;
+    color:white;
+    font-size:18px;
+    margin-right:15px;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+.buttons button:hover{
+    background:#084298;
+    transform:translateY(-3px);
+}
+
+.hero-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-image img{
+    width:100%;
+    max-width:450px;
+    height:auto;
+    aspect-ratio:1/1;
+    border-radius:50%;
+    object-fit:cover;
+    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* Common Sections */
+
+.section{
+    width:100%;
+    min-height:auto;
+    padding:60px 80px;
+    text-align:center;
+    scroll-margin-top:80px;
+}
+
+.section h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.section p{
+    font-size:24px;
+    line-height:1.8;
+}
+
+/* Skills */
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:35px;
+    margin-top:30px;
+}
+
+.card{
+    border:1px solid black;
+    padding:22px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    background:white;
+    font-size:20px;
+}
+
+/* Projects */
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-top:30px;
+}
+
+.project-card{
+    border:1px solid black;
+    padding:25px;
+    border-radius:10px;
+    background:white;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+.project-card h3{
+    margin-bottom:10px;
+}
+
+/* Contact */
+
+.contact-form{
+    width:100%;
+    max-width:700px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:15px;
+    font-size:18px;
+}
+
+.contact-form button{
+    padding:15px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+.contact-form button:hover{
+    background:#084298;
+    transform:translateY(-3px);
+}
+
+/* Footer */
+
+footer{
+    width:100%;
+    background:black;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* Responsive Design */
+
+@media (max-width:992px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        gap:40px;
+    }
+
+    .hero-title{
+        font-size:55px;
+    }
+
+    .hero-content h2{
+        font-size:35px;
+    }
+
+    .hero-content p{
+        font-size:22px;
+    }
+
+    .skills-grid,
+    .project-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media (max-width:768px){
+
+    .navbar{
+        padding:0 20px;
+    }
+
+    .logo{
+        font-size:28px;
+    }
+
+    .nav-links{
+        gap:15px;
+    }
+
+    .nav-links a{
+        font-size:16px;
+    }
+
+    .hero{
+        padding:120px 20px 40px;
+    }
+
+    .section{
+        padding:50px 20px;
+    }
+
+    .hero-title{
+        font-size:40px;
+    }
+
+    .hero-content h2{
+        font-size:28px;
+    }
+
+    .hero-content p{
+        font-size:18px;
+    }
+
+    .skills-grid,
+    .project-grid{
+        grid-template-columns:1fr;
+    }
+}
